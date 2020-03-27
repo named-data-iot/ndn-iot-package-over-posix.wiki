@@ -44,7 +44,7 @@ Usually they are explained by logs if you turn the logging on. Common failures a
 
 As above mentioned, Pub/Sub module only keep the latest Data per topic. The previous published Data will "lost" when publishing a new one on the same topic. You may need a local Data repository to keep the whole history on certain topics.
 
-The inserter can periodically send Interest on topics insert every new Data into the local database. Data's exact name will be registerd as prefix on the Repo-hosted machine's NFD.
+The [inserter](https://github.com/named-data-iot/repo-insert) can periodically send Interest on topics insert every new Data into the local database. Data's exact name will be registerd as prefix on the Repo-hosted machine's NFD.
 
 ```
       ------------           --------------          ---------------
@@ -75,13 +75,13 @@ Follow the [instructions](https://github.com/named-data-iot/ndn-iot-package-over
 
 See the NFD log teriminal and note the newly emerged face id
 
-Then you can use similar ways to run the tutorial-app-sub, which will 
+Then you can use similar ways to run the [tutorial-app-sub(https://github.com/named-data-iot/ndn-iot-package-over-posix/blob/master/examples/tutorial-app-sub.c), which will 
 
 * Bootstrap
 * Request the key for the ```NDN_SD_LED```
 * Subscribe the ```NDN_SD_LED``` service
 * See the NFD log teriminal and note the newly emerged face id
 
-Pub and Sub application are connected to NFD through [Unix face](https://github.com/named-data-iot/ndn-iot-package-over-posix/blob/master/examples/tutorial-app.c#L197, which further set as the default route for Pub and Sub on prefix ``/ndn-iot``. But Interest from Sub application will not be forwarded to the Pub application. NFD receives the Interests and finds no route the it drop. Thus you should set up route for prefix ``/ndn-iot``on NFD so Interests can be forwarded. Command [nfdc route](http://named-data.net/doc/NFD/current/manpages/nfdc-route.html) add will help. It requires you know the face id of Pub and Sub. You can get them from NFD log (as mentioned above) or [ndn-cc](https://github.com/zjkmxy/ndn-cc).
+Pub and Sub application are connected to NFD through [Unix face](https://github.com/named-data-iot/ndn-iot-package-over-posix/blob/master/examples/tutorial-app.c#L197), which further set as the default route for Pub and Sub on prefix ``/ndn-iot``. But Interest from Sub application will not be forwarded to the Pub application. NFD receives the Interests and finds no route the it drop. Thus you should set up route for prefix ``/ndn-iot``on NFD so Interests can be forwarded. Command [nfdc route](http://named-data.net/doc/NFD/current/manpages/nfdc-route.html) add will help. It requires you know the face id of Pub and Sub. You can get them from NFD log (as mentioned above) or [ndn-cc](https://github.com/zjkmxy/ndn-cc).
 
 
