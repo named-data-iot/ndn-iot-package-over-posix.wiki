@@ -75,7 +75,7 @@ Follow the [instructions](https://github.com/named-data-iot/ndn-iot-package-over
 
 See the NFD log teriminal and note the newly emerged face id
 
-Then you can use similar ways to run the [tutorial-app-sub(https://github.com/named-data-iot/ndn-iot-package-over-posix/blob/master/examples/tutorial-app-sub.c), which will 
+Then you can use similar ways to run the [tutorial-app-sub](https://github.com/named-data-iot/ndn-iot-package-over-posix/blob/master/examples/tutorial-app-sub.c), which will 
 
 * Bootstrap
 * Request the key for the ```NDN_SD_LED```
