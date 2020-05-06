@@ -2,7 +2,7 @@ Note
 
 POSIX package consists of three parts: ndn-lite, ndn-iot-controller and posix adaptations & examples.
 
-ndn-lite
+**ndn-lite**
 
 * [x] Unifying the behavior when encode/decode KeyID
 * [ ] Change key storage to support per service per certificate
@@ -10,16 +10,18 @@ ndn-lite
 * [ ] Log error messages from forwarder
 * [ ] Changable freshness period in data publishing. (Note: experience shows too short freshness period will cause the repo insertion failure)
 
-ndn-iot-controller
+**ndn-iot-controller**
 
 * [x] Using signature info to help access control
 * [ ] Change to per service per certificate
-* [ ] Asking devices which `room` instead of `livingroom` by default
+* [ ] Check whether the device has already bootstrapped
+* [ ] Verify the signature:pre_installed_ecc_key
+* [ ] Asking which `room` instead of `livingroom` by default
 * [ ] Publish certificate to the repo
 
-posix adaptations & examples
+**posix adaptations & examples**
 * [ ] Clean and update examples
 * [ ] Upgrade the tests to the new version
 
-general
+**general**
 * [ ] Need Pub/Sub APIs written in python-ndn 
