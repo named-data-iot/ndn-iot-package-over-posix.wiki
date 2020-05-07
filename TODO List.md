@@ -5,10 +5,9 @@ POSIX package consists of three parts: ndn-lite, ndn-iot-controller and posix ad
 **ndn-lite**
 
 * [x] Unifying the behavior when encode/decode KeyID
+* [ ] User-defined freshness period in data publishing
 * [ ] Change key storage to support per service per certificate
 * [ ] Implement content store
-* [ ] Log error messages from forwarder
-* [ ] Changable freshness period in data publishing. (Note: experience shows too short freshness period will cause the repo insertion failure)
 
 **ndn-iot-controller**
 
