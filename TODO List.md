@@ -6,14 +6,15 @@ POSIX package consists of three parts: ndn-lite, ndn-iot-controller and posix ad
 
 * [x] Unifying the behavior when encode/decode KeyID
 * [x] User-defined freshness period in data publishing
-* [ ] Upgrade key storage to support per service per certificate
+* [x] Upgrade key storage to support per service per certificate
+* [ ] Update documentation
 * [ ] Implement content store
 
 **ndn-iot-controller**
 
 * [x] Using signature info to help access control
 * [x] Check whether the device has already bootstrapped
-* [ ] Upgrade to per service per certificate
+* [x] Upgrade to per service per certificate
 * [ ] Verify the signature:pre_installed_ecc_key
 * [ ] Asking which `room` instead of `livingroom` by default
 * [ ] Publish certificate to the repo
